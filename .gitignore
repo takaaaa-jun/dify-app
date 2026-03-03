@@ -3,6 +3,10 @@ __pycache__/
 *.py[cod]
 *$py.class
 
+csv_exports/
+custom_scripts/
+docker/.env.backup
+
 # C extensions
 *.so
 

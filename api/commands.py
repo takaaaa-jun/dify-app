@@ -710,6 +710,7 @@ def upgrade_db():
 
         except Exception:
             logger.exception("Failed to execute database migration")
+            raise
         finally:
             lock.release()
     else:
